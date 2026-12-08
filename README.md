@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # SwiftParcel Courier Booking & Tracking System
 
 ITUE301 Set A · D25CE164 · Batch D2
@@ -102,3 +103,6 @@ A durable queue with separate workers and idempotent jobs lets any stateless API
 - `server.js` registers the listener once. The listener yields during its two-second delay, allowing the 201 response to finish first.
 - Capture My Parcels with badges and the status filter, Postman booking 201 and duplicate-registration 409, Vite chunk output and Slow 3G Network, Postman MISS/HIT headers, the backend request and notification log lines, and a stored parcel in Compass or Atlas.
 - Submit the public repo `itue301-exam-D25CE164-D2`, the final commit SHA and `D25CE164_SetA_Report.pdf` through the faculty Google Form.
+=======
+# itue301-exam-D25CE164-D2
+>>>>>>> origin/main
